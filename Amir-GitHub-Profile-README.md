@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Amir Mansour Eid 👋</h1>
+<h1 align="center">Hi, I'm Amir Eid 👋</h1>
 
 <p align="center">
   <strong>AI &amp; Machine Learning Engineer · IBM Certified · Generative AI &amp; NLP</strong>
