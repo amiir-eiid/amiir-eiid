@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ai-portfolio-lab-84ca.sunshinyboar10.chatgpt.site/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-087F8C?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a>
+  <a href="https://amir-eid.pages.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-087F8C?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a>
   <a href="https://www.linkedin.com/in/amir-eid-808530263/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
   <a href="mailto:amiir.mansourr@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
 </p>
